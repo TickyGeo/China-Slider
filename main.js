@@ -8,7 +8,7 @@ const image = [
     'https://wallpapercat.com/w/full/1/c/d/35312-3840x2160-desktop-4k-china-background.jpg',
     'https://4kwallpapers.com/images/wallpapers/qingdao-china-night-cityscape-city-lights-reflections-5k-3840x2160-1600.jpg',
     'https://wallpapercat.com/w/full/e/f/1/35389-2560x1600-desktop-hd-china-wallpaper.jpg',
-    'https://images.photowall.com/products/52920/great-wall-of-china.jpg?w=698&h=698&q=85',
+    'https://wallpapercave.com/wp/wp15656956.jpg',
 ];
 
 let cur = 0;
